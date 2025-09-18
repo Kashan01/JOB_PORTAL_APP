@@ -63,18 +63,18 @@ This full-stack web application is designed to bridge the gap between job seeker
    `git clone <repository_url>`
 
 2. **🖥️ Navigate to the directory:**  
-   `cd JobJunction`
+   `cd MERN_Job_Portal_Website`
 
 3. **🔧 Install the backend dependencies:**  
    Navigate to the backend directory and install dependencies:
-   `cd backend && npm install`
+   `cd job-portal-server && npm install`
 
 4. **🔧 Install the frontend dependencies:**  
    Navigate to the frontend directory and install dependencies:
-   `cd frontend && npm install`
+   `cd job-portal-client && npm install`
 
 5. **⚙️ Set up environment variables:**  
-   Add your environment variables for Firebase and MongoDB in `.env` files for both the frontend and backend.
+   Added your environment variables for Firebase and MongoDB in `.env` files for both the frontend and backend.
 
 6. **🚀 Run the application:**  
    Run the backend and frontend servers:
@@ -83,7 +83,7 @@ This full-stack web application is designed to bridge the gap between job seeker
      `npm start` (from the `backend` directory)
 
    - **Frontend:**  
-     `npm start` (from the `frontend` directory)
+     `npm run dev` (from the `frontend` directory)
 
 7. **🌐 Open the application:**  
    Open the app in your browser at `http://localhost:3000`.
